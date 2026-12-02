@@ -38,7 +38,6 @@ const TEAM_MEMBERS = [
 // ✏️  Add pairs of people who should NEVER be scheduled together automatically.
 // Each entry is [Person A, Person B] — order doesn't matter.
 const RESTRICTED_PAIRS = [
-  ["Roshane Nembhard", "Cynthia Francis"],
   ["Elias Williams", "Brielle Pillay"],
   // New members — avoid pairing together
   ["Elias Williams", "Shelka Eccleston"],
